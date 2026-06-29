@@ -1,0 +1,150 @@
+import { Question } from "@/types/question";
+
+export const mission1: Question[] = [
+  {
+    id: "MAT-GEO-0001",
+    subject: "matematica",
+    topic: "geometria_piana",
+    subtopic: "area_triangolo",
+    difficulty: 1,
+    question: "Qual è l'area di un triangolo con base 8 cm e altezza 5 cm?",
+    answers: ["20 cm²", "40 cm²", "16 cm²", "13 cm²"],
+    correct: 0,
+    explanation: "Area = (base × altezza) ÷ 2. Quindi (8 × 5) ÷ 2 = 20 cm².",
+    memoryTip: "Il triangolo è metà del rettangolo con la stessa base e altezza.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "MAT-ALG-0002",
+    subject: "matematica",
+    topic: "equazioni",
+    difficulty: 1,
+    question: "Quanto vale x nell'equazione x + 7 = 15?",
+    answers: ["6", "7", "8", "9"],
+    correct: 2,
+    explanation: "Per trovare x devi togliere 7 da entrambi i lati: 15 - 7 = 8.",
+    memoryTip: "Nelle equazioni fai la stessa operazione da entrambe le parti.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "MAT-PER-0003",
+    subject: "matematica",
+    topic: "percentuali",
+    difficulty: 1,
+    question: "Il 20% di 80 è...",
+    answers: ["8", "12", "16", "20"],
+    correct: 2,
+    explanation: "20% significa 20 su 100. Quindi 80 × 20 ÷ 100 = 16.",
+    memoryTip: "Il 20% è un quinto: 80 ÷ 5 = 16.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "MAT-SOL-0004",
+    subject: "matematica",
+    topic: "geometria_solida",
+    subtopic: "volume_cubo",
+    difficulty: 1,
+    question: "Qual è il volume di un cubo con lato 3 cm?",
+    answers: ["9 cm³", "18 cm³", "27 cm³", "12 cm³"],
+    correct: 2,
+    explanation: "Il volume del cubo è lato × lato × lato. Quindi 3 × 3 × 3 = 27 cm³.",
+    memoryTip: "Cubo = lato alla terza.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "ITA-LOG-0005",
+    subject: "italiano",
+    topic: "analisi_logica",
+    difficulty: 1,
+    question: "Nella frase 'Marco legge un libro', qual è il soggetto?",
+    answers: ["Marco", "legge", "un libro", "libro"],
+    correct: 0,
+    explanation: "Il soggetto è chi compie l'azione. In questa frase è Marco.",
+    memoryTip: "Chiediti: chi compie l'azione?",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "ITA-LES-0006",
+    subject: "italiano",
+    topic: "lessico",
+    difficulty: 1,
+    question: "Qual è il contrario di 'generoso'?",
+    answers: ["Altruista", "Avaro", "Gentile", "Disponibile"],
+    correct: 1,
+    explanation: "'Generoso' indica chi dà volentieri. Il contrario è 'avaro'.",
+    memoryTip: "Avaro = chi non vuole condividere.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "SCI-BIO-0007",
+    subject: "scienze",
+    topic: "biologia",
+    difficulty: 1,
+    question: "Quale organo pompa il sangue nel corpo?",
+    answers: ["Polmoni", "Cuore", "Fegato", "Stomaco"],
+    correct: 1,
+    explanation: "Il cuore funziona come una pompa e spinge il sangue in tutto il corpo.",
+    memoryTip: "Cuore e circolazione vanno insieme.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "GEO-EUR-0008",
+    subject: "geografia",
+    topic: "europa",
+    difficulty: 1,
+    question: "Quale Stato confina con l'Italia a nord-ovest?",
+    answers: ["Austria", "Francia", "Slovenia", "Croazia"],
+    correct: 1,
+    explanation: "A nord-ovest l'Italia confina con la Francia.",
+    memoryTip: "La Francia è verso Piemonte e Valle d'Aosta.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "LOG-SER-0009",
+    subject: "logica",
+    topic: "serie_numeriche",
+    difficulty: 1,
+    question: "Completa la serie: 2, 4, 8, 16, ...",
+    answers: ["18", "24", "32", "64"],
+    correct: 2,
+    explanation: "Ogni numero viene moltiplicato per 2. Dopo 16 viene 32.",
+    memoryTip: "Cerca sempre la regola della serie.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "CUL-ART-0010",
+    subject: "cultura",
+    topic: "arte",
+    difficulty: 1,
+    question: "Chi ha dipinto la Gioconda?",
+    answers: ["Michelangelo", "Leonardo da Vinci", "Raffaello", "Caravaggio"],
+    correct: 1,
+    explanation: "La Gioconda è uno dei dipinti più famosi di Leonardo da Vinci.",
+    memoryTip: "Gioconda = Leonardo.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "ENG-IRR-0011",
+    subject: "inglese",
+    topic: "verbi_irregolari",
+    difficulty: 1,
+    question: "Qual è il passato del verbo inglese 'go'?",
+    answers: ["goed", "went", "gone", "goes"],
+    correct: 1,
+    explanation: "'Go' è irregolare: il past simple è 'went'.",
+    memoryTip: "Go, went, gone.",
+    source: "Stai sul Pezzo"
+  },
+  {
+    id: "ENG-VOC-0012",
+    subject: "inglese",
+    topic: "vocabolario",
+    difficulty: 1,
+    question: "'Bridge' in italiano significa...",
+    answers: ["Ponte", "Strada", "Fiume", "Collina"],
+    correct: 0,
+    explanation: "'Bridge' significa 'ponte'.",
+    memoryTip: "London Bridge = Ponte di Londra.",
+    source: "Stai sul Pezzo"
+  }
+];
